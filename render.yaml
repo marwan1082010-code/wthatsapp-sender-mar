@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: whatsapp-sender-mar
+    env: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    envVars:
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASS
+        value: marwan2026
